@@ -9,6 +9,7 @@ A mouse rides a rolling wheel of cheese. Keep it balanced and don't let it fall.
 ## The game
 
 - 600 levels across 20 worlds, then the levels keep going
+- An endless mode with three lives and a distance record
 - 77 places to ride through, including a kitchen, a harbour, a castle and the Moon
 - 12 pets to ride with, from a mouse to a panda
 - 17 kinds of obstacles, races against a rival, and a new daily level
@@ -17,6 +18,16 @@ A mouse rides a rolling wheel of cheese. Keep it balanced and don't let it fall.
 The game and the website are in Russian.
 
 ![Gameplay on the first level](preview/gameplay.jpg)
+
+## Endless mode
+
+One road with no finish line. The mouse rides across a kitchen floor, spirals up a table leg, climbs over the cupboard, goes out of the window and over the rooftops into the next house. Rooms, roofs and obstacles change from house to house, and each one is harder than the last.
+
+- You start with 3 lives. Falling off the road costs one and takes you back to the last flag.
+- Every house hides an extra life. You can hold up to 5.
+- Your best distance is saved, and the cheese you collect goes to the shop.
+
+![Riding across a roof in endless mode](preview/endless.jpg)
 
 ## Controls
 
